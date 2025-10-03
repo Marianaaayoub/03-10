@@ -1,0 +1,64 @@
+.merienda {
+ font-family: "Merienda", cursive;
+ font-optical-sizing: auto;
+ font-weight:400;
+ font-style: normal;
+}
+body{
+     margin: 0%;
+     background: linear-gradient(120deg, #C71585,#D8BFD8,#FFC0CB,#DB7093);
+     color:rgba(201, 255, 255);
+     display:flex;
+     flex-direction:column;
+     align-items: center;
+     font-family: "merienda", cursive;
+}
+header{
+     text-align: center;
+     padding: 30px;
+}
+header img{
+    width: 150px;
+     height: 150px;
+     border-radius: 50%;
+     border: 4px#F5FFFA;
+}
+header h1{
+    margin: 15px 0 5px;
+    font-size: 20px;
+}
+main{
+    display: flex;
+     flex-direction: column;
+     gap: 20px;
+     width: 80%;
+     max-width: 400px;
+}
+.card{
+     background: rgba(133, 154, 224, 0.1);
+     border-radius: 12px;
+     padding: 20px;
+     text-align: center;
+     transition: transform 0.2s ease;
+
+}
+.card:hover{
+     transform: scale(1.05);
+}
+.card h2{
+     margin-bottom: 10px;
+}
+.cord a{
+     display: inline-block;
+     margin-top: 10px;
+    padding: 10px 20px;
+     background-color: #d8dee7;
+     text-align: none;
+     border-radius: 0px;
+     font-weight: bold;
+}
+footer{
+     margin: 30px;
+     font-size: 14px;
+}
+
